@@ -15,9 +15,9 @@ case $ARCH in
 esac
 
 # prepare the download URL
-GITHUB_LATEST_VERSION=$(curl -L -s -H 'Accept: application/json' https://github.com/kennywillbe/rustydocker/releases/latest | sed -e 's/.*"tag_name":"\([^"]*\)".*/\1/')
+GITHUB_LATEST_VERSION=$(curl -L -s -H 'Accept: application/json' https://github.com/emresimseeek/rustydocker/releases/latest | sed -e 's/.*"tag_name":"\([^"]*\)".*/\1/')
 GITHUB_FILE="rustydocker_${GITHUB_LATEST_VERSION//v/}_$(uname -s)_${ARCH}.tar.gz"
-GITHUB_URL="https://github.com/kennywillbe/rustydocker/releases/download/${GITHUB_LATEST_VERSION}/${GITHUB_FILE}"
+GITHUB_URL="https://github.com/emresimseeek/rustydocker/releases/download/${GITHUB_LATEST_VERSION}/${GITHUB_FILE}"
 
 # install/update the local binary
 curl -L -o rustydocker.tar.gz "$GITHUB_URL"

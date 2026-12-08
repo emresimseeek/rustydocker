@@ -2,7 +2,7 @@
 
 A fast, compose-first Docker TUI written in Rust. A modern alternative to lazydocker.
 
-[![CI](https://github.com/kennywillbe/rustydocker/actions/workflows/ci.yml/badge.svg)](https://github.com/kennywillbe/rustydocker/actions/workflows/ci.yml)
+[![CI](https://github.com/emresimseeek/rustydocker/actions/workflows/ci.yml/badge.svg)](https://github.com/emresimseeek/rustydocker/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-1.88+-orange)](https://www.rust-lang.org/)
 
@@ -53,13 +53,13 @@ to the original cyan/green look.
 ### Binary (recommended)
 
 ```bash
-curl https://raw.githubusercontent.com/kennywillbe/rustydocker/master/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/emresimseeek/rustydocker/master/install.sh | bash
 ```
 
 Or specify a custom install directory:
 
 ```bash
-DIR=/usr/local/bin curl https://raw.githubusercontent.com/kennywillbe/rustydocker/master/install.sh | bash
+DIR=/usr/local/bin curl -fsSL https://raw.githubusercontent.com/emresimseeek/rustydocker/master/install.sh | bash
 ```
 
 ### From source

@@ -6,7 +6,7 @@ Thanks for your interest in contributing! Here's how to get started.
 
 ```bash
 # Clone the repo
-git clone https://github.com/kennywillbe/rustydocker.git
+git clone https://github.com/emresimseeek/rustydocker.git
 cd rustydocker
 
 # Build
