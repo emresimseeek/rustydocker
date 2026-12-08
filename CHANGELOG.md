@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.5.5](https://github.com/emresimseeek/rustydocker/compare/v0.5.4...v0.5.5) (2026-12-08)
+
+
+### Bug Fixes
+
+* update GitHub username references to emresimseeek ([#82](https://github.com/emresimseeek/rustydocker/issues/82)) ([a6f7661](https://github.com/emresimseeek/rustydocker/commit/a6f766167796dad76116777ebefcf089bc123315))
+
+
+### Dependencies
+
+* bump cookie from 0.18.1 to 0.18.3 ([#81](https://github.com/emresimseeek/rustydocker/issues/81)) ([32a893e](https://github.com/emresimseeek/rustydocker/commit/32a893e2e8bbae6fc7df2105082c519c9c2c3067))
+* bump the cargo-deps group with 4 updates ([#80](https://github.com/emresimseeek/rustydocker/issues/80)) ([50259ec](https://github.com/emresimseeek/rustydocker/commit/50259ec05e1e122e3da0ca5148db464e6301e08d))
+
 ## [0.5.4](https://github.com/kennywillbe/rustydocker/compare/v0.5.3...v0.5.4) (2026-11-25)
 
 
