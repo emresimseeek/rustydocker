@@ -14,7 +14,7 @@ use tokio::sync::mpsc::UnboundedSender;
 /// 6-hour cache TTL for the GitHub latest-release check.
 pub const CACHE_TTL_SECS: u64 = 6 * 60 * 60;
 
-pub const GITHUB_REPO_OWNER: &str = "kennywillbe";
+pub const GITHUB_REPO_OWNER: &str = "emresimseeek";
 pub const GITHUB_REPO_NAME: &str = "rustydocker";
 
 /// Result of a background update check, delivered to the main loop.
